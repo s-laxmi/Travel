@@ -1,0 +1,179 @@
+.templeDetail {
+  .detailContainer {
+    padding: 2rem 0;
+  }
+
+  .backBtn {
+    display: inline-flex;
+    align-items: center;
+    margin-top: 1.5rem;
+    padding: 0.75rem 1.5rem;
+    letter-spacing: 0.05em;
+  }
+
+  .backIcon {
+    font-size: 1.2rem;
+    margin-right: 0.65rem;
+  }
+
+  .detailTop {
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 1.5rem;
+    gap: 1rem;
+    flex-wrap: wrap;
+  }
+
+  .videoBtn {
+    background: var(--SecondaryColor);
+  }
+
+  .detailHeader {
+    margin-bottom: 2rem;
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+  }
+
+  .detailTitleGroup {
+    display: flex;
+    flex-direction: column;
+    gap: 0.75rem;
+  }
+
+  .detailTitle {
+    font-size: 2.4rem;
+    line-height: 1.1;
+    color: var(--blackColor);
+  }
+
+  .detailSubtitle {
+    color: var(--textColor);
+    max-width: 720px;
+  }
+
+  .detailBadges {
+    flex-wrap: wrap;
+    gap: 0.75rem;
+  }
+
+  .badge {
+    background: var(--bodyColor);
+    color: var(--blackColor);
+    padding: 0.65rem 1rem;
+    border-radius: 1.5rem;
+    font-weight: 500;
+    box-shadow: 0 0.3rem 0.8rem rgba(0, 0, 0, 0.05);
+  }
+
+  .detailContent {
+    grid-template-columns: 1fr;
+    gap: 2rem;
+  }
+
+  .detailImage {
+    margin-bottom: 2rem;
+  }
+
+  .detailImage img {
+    border-radius: 1.5rem;
+    object-fit: cover;
+    width: 100%;
+    max-height: 540px;
+  }
+
+  .detailInfo {
+    background: var(--whiteColor);
+    border-radius: 1.5rem;
+    padding: 2rem;
+    box-shadow: 0 1rem 3rem rgba(0, 0, 0, 0.08);
+    margin-top: 1.5rem;
+  }
+
+  .infoGrid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 1rem;
+    margin-bottom: 2rem;
+  }
+
+  .infoCard {
+    background: var(--bodyColor);
+    border-radius: 1.25rem;
+    padding: 1rem 1.25rem;
+    border: 1px solid rgba(0, 0, 0, 0.05);
+  }
+
+  .infoCard h5 {
+    margin-bottom: 0.75rem;
+    color: var(--PrimaryColor);
+    font-size: 0.95rem;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+  }
+
+  .infoCard p {
+    color: var(--textColor);
+    line-height: 1.7;
+  }
+
+  .detailBlock {
+    margin-bottom: 1.75rem;
+  }
+
+  .detailBlock h4 {
+    margin-bottom: 0.85rem;
+    color: var(--PrimaryColor);
+    font-size: 1.1rem;
+  }
+
+  .detailBlock p,
+  .detailBlock ul {
+    color: var(--textColor);
+    line-height: 1.8;
+  }
+
+  .detailBlock ul {
+    padding-left: 1.2rem;
+  }
+
+  .detailBlock li {
+    margin-bottom: 0.6rem;
+  }
+
+  .twoColumn {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+  }
+
+  .detailBtn {
+    margin-top: 1.5rem;
+  }
+}
+
+@media screen and (min-width: 768px) {
+  .templeDetail .infoGrid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .templeDetail .twoColumn {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+@media screen and (min-width: 1024px) {
+  .templeDetail {
+    .detailContainer {
+      padding: 3rem 0;
+    }
+
+    .detailTitle {
+      font-size: 2.8rem;
+    }
+
+    .detailInfo {
+      padding: 2.5rem;
+    }
+  }
+}

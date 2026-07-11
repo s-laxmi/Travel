@@ -1,0 +1,620 @@
+:root {
+  --PrimaryColor: hsl(199, 100%, 33%);
+  --SecondaryColor: hsl(187, 85%, 43%);
+  --gradientColor: linear-gradient(to right, hsl(187, 85%, 43%), hsl(199, 100%, 33%));
+  --whiteColor: hsl(0, 0%, 100%);
+  --blackColor: hsl(201, 33%, 16%);
+  --textColor: hsl(240, 4%, 36%);
+  --whiteColorDream: hsl(0, 0%, 93%);
+  --greyText: rgb(190, 190, 190);
+  --inputColor: rgb(239, 239, 239);
+  --bodyColor: rgb(240, 240, 246);
+  --cardBG: rgb(225, 225, 235);
+  --cardHover: rgb(225, 225, 225);
+}
+
+.packages {
+  width: 100%;
+
+  .secTitle {
+    text-align: center;
+    margin-bottom: 2rem;
+
+    .title {
+      position: relative;
+      color: var(--textColor);
+      margin: 1rem 0;
+      font-size: 2rem;
+
+      &::after {
+        position: absolute;
+        content: '';
+        background: var(--SecondaryColor);
+        height: 5px;
+        width: 150px;
+        left: 50%;
+        transform: translateX(-50%);
+        bottom: 5px;
+        z-index: -1;
+      }
+    }
+
+    .subtitle {
+      color: var(--greyText);
+      margin-top: 0.5rem;
+      font-size: 1rem;
+    }
+  }
+
+  .packagesContainer {
+    .stateSection {
+      margin-bottom: 3rem;
+
+      .stateTitle {
+        color: var(--blackColor);
+        font-size: 1.5rem;
+        margin-bottom: 1.5rem;
+        padding-bottom: 0.75rem;
+        border-bottom: 3px solid var(--SecondaryColor);
+        text-transform: uppercase;
+        letter-spacing: 1px;
+      }
+
+      .templesGrid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+        gap: 1.5rem;
+
+        .packageCard {
+          background: white;
+          border-radius: 10px;
+          box-shadow: 0 2px 8px rgba(140, 140, 141, 0.3);
+          cursor: pointer;
+          transition: all 0.3s ease;
+          overflow: hidden;
+
+          &:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 6px 16px rgba(140, 140, 141, 0.5);
+          }
+
+          .cardHeader {
+            display: flex;
+            justify-content: space-between;
+            align-items: flex-start;
+            padding: 1.5rem;
+            background: linear-gradient(135deg, var(--SecondaryColor), var(--PrimaryColor));
+            color: white;
+
+            h4 {
+              margin: 0;
+              font-size: 1.1rem;
+              margin-bottom: 0.5rem;
+            }
+
+            .deity {
+              margin: 0;
+              display: flex;
+              align-items: center;
+              gap: 0.5rem;
+              font-size: 0.9rem;
+              opacity: 0.9;
+
+              .icon {
+                font-size: 0.8rem;
+              }
+            }
+
+            .toggleIcon {
+              font-size: 1.5rem;
+              font-weight: bold;
+              min-width: 30px;
+              text-align: right;
+            }
+          }
+
+          &.expanded {
+            .cardHeader {
+              border-bottom: 2px solid var(--inputColor);
+            }
+          }
+
+          .cardDetails {
+            padding: 1.5rem;
+            max-height: 2000px;
+            overflow: hidden;
+            animation: slideDown 0.3s ease;
+
+            @keyframes slideDown {
+              from {
+                opacity: 0;
+                max-height: 0;
+              }
+              to {
+                opacity: 1;
+                max-height: 2000px;
+              }
+            }
+
+            .detailSection {
+              margin-bottom: 1.5rem;
+
+              .sectionTitle {
+                color: var(--blackColor);
+                font-size: 1rem;
+                margin: 0 0 0.75rem 0;
+                display: flex;
+                align-items: center;
+                gap: 0.5rem;
+
+                .icon {
+                  font-size: 1.1rem;
+                  color: var(--SecondaryColor);
+                }
+              }
+
+              .detailContent {
+                display: grid;
+                gap: 0.5rem;
+
+                .detailItem {
+                  display: flex;
+                  justify-content: space-between;
+                  padding: 0.5rem;
+                  background: var(--bodyColor);
+                  border-radius: 6px;
+                  font-size: 0.9rem;
+
+                  .label {
+                    color: var(--textColor);
+                    font-weight: 600;
+                  }
+
+                  .value {
+                    color: var(--blackColor);
+                    font-weight: 500;
+                  }
+                }
+              }
+
+              .facilitiesList {
+                display: grid;
+                grid-template-columns: 1fr;
+                gap: 0.5rem;
+
+                .facility {
+                  color: var(--textColor);
+                  padding: 0.5rem;
+                  background: var(--bodyColor);
+                  border-radius: 6px;
+                  font-size: 0.9rem;
+                  display: flex;
+                  align-items: center;
+
+                  &::before {
+                    content: '';
+                    display: inline-block;
+                    width: 6px;
+                    height: 6px;
+                    background: var(--SecondaryColor);
+                    border-radius: 50%;
+                    margin-right: 0.75rem;
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+
+  .notesSection {
+    background: var(--bodyColor);
+    padding: 2rem;
+    border-radius: 10px;
+    margin-top: 3rem;
+    border-left: 4px solid var(--SecondaryColor);
+
+    h4 {
+      color: var(--blackColor);
+      margin-top: 0;
+      font-size: 1.1rem;
+    }
+
+    ul {
+      margin: 0;
+      padding-left: 1.5rem;
+      color: var(--textColor);
+
+      li {
+        margin-bottom: 0.5rem;
+        line-height: 1.6;
+      }
+    }
+  }
+}
+
+// MEDIA QUERIES
+@media screen and (max-width: 768px) {
+  .packages {
+    .secTitle {
+      .title {
+        font-size: 1.5rem;
+
+        &::after {
+          width: 120px !important;
+        }
+      }
+
+      .subtitle {
+        font-size: 0.9rem;
+      }
+    }
+
+    .packagesContainer {
+      .stateSection {
+        .stateTitle {
+          font-size: 1.2rem;
+        }
+
+        .templesGrid {
+          grid-template-columns: 1fr;
+
+          .packageCard {
+            .cardHeader {
+              padding: 1rem;
+
+              h4 {
+                font-size: 1rem;
+              }
+            }
+
+            .cardDetails {
+              padding: 1rem;
+            }
+
+            .bookBtn {
+              width: 100%;
+              margin-top: 1.5rem;
+              padding: 0.75rem 1.5rem;
+              background: var(--PrimaryColor);
+              color: var(--whiteColor);
+              border: none;
+              border-radius: 8px;
+              font-size: 1rem;
+              font-weight: 600;
+              cursor: pointer;
+              transition: all 0.3s ease;
+
+              &:hover {
+                background: var(--SecondaryColor);
+                transform: translateY(-2px);
+                box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+              }
+            }
+          }
+        }
+      }
+    }
+
+    .notesSection {
+      padding: 1.5rem;
+
+      h4 {
+        font-size: 1rem;
+      }
+
+      ul {
+        padding-left: 1.25rem;
+
+        li {
+          font-size: 0.9rem;
+        }
+      }
+    }
+  }
+
+  /* Booking Modal */
+  .bookingModal {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: rgba(0, 0, 0, 0.5);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 1000;
+    padding: 1rem;
+
+    .bookingForm,
+    .confirmationPage {
+      background: white;
+      border-radius: 12px;
+      padding: 2rem;
+      max-width: 500px;
+      width: 100%;
+      max-height: 90vh;
+      overflow-y: auto;
+      position: relative;
+      box-shadow: 0 10px 40px rgba(0, 0, 0, 0.3);
+
+      .closeBtn {
+        position: absolute;
+        top: 1rem;
+        right: 1rem;
+        background: none;
+        border: none;
+        font-size: 1.5rem;
+        cursor: pointer;
+        color: var(--greyText);
+
+        &:hover {
+          color: var(--blackColor);
+        }
+      }
+
+      h3 {
+        color: var(--blackColor);
+        margin-bottom: 0.5rem;
+        font-size: 1.3rem;
+      }
+
+      h4 {
+        color: var(--blackColor);
+        margin-bottom: 1.5rem;
+        font-size: 1.3rem;
+      }
+    }
+
+    .bookingForm {
+      .templeBookingSummary {
+        background: linear-gradient(135deg, var(--bodyColor), var(--whiteColorDream));
+        padding: 1.5rem;
+        border-radius: 10px;
+        margin-bottom: 1.5rem;
+        border-left: 4px solid var(--PrimaryColor);
+
+        h3 {
+          font-size: 1.2rem;
+          margin: 0 0 0.5rem 0;
+          color: var(--blackColor);
+        }
+
+        .location {
+          color: var(--greyText);
+          font-size: 0.95rem;
+          margin: 0.25rem 0;
+        }
+
+        .deity {
+          color: var(--textColor);
+          font-size: 0.9rem;
+          margin-bottom: 1rem;
+          font-weight: 500;
+        }
+
+        .summaryGrid {
+          display: grid;
+          grid-template-columns: repeat(2, 1fr);
+          gap: 1rem;
+          margin-bottom: 1.5rem;
+
+          .summaryItem {
+            background: white;
+            padding: 0.75rem;
+            border-radius: 6px;
+            text-align: center;
+
+            .label {
+              display: block;
+              font-size: 0.75rem;
+              color: var(--greyText);
+              text-transform: uppercase;
+              letter-spacing: 0.5px;
+              margin-bottom: 0.25rem;
+            }
+
+            .value {
+              display: block;
+              font-size: 0.9rem;
+              font-weight: 600;
+              color: var(--PrimaryColor);
+            }
+          }
+        }
+
+        .summarySection {
+          h5 {
+            font-size: 0.85rem;
+            color: var(--textColor);
+            margin-bottom: 0.75rem;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+          }
+
+          .facilitiesGrid {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 0.5rem;
+
+            .facilityTag {
+              background: white;
+              padding: 0.5rem 0.75rem;
+              border-radius: 4px;
+              font-size: 0.85rem;
+              color: var(--textColor);
+              border-left: 2px solid var(--SecondaryColor);
+            }
+          }
+        }
+      }
+
+      .formDivider {
+        height: 2px;
+        background: linear-gradient(90deg, var(--inputColor), transparent);
+        margin: 1.5rem 0;
+      }
+
+      .formTitle {
+        font-size: 1.1rem;
+        color: var(--textColor);
+        margin-bottom: 1.5rem;
+        text-align: center;
+      }
+
+      .formGroup {
+        margin-bottom: 1.5rem;
+        display: flex;
+        flex-direction: column;
+
+        label {
+          font-weight: 600;
+          color: var(--textColor);
+          margin-bottom: 0.5rem;
+          font-size: 0.9rem;
+        }
+
+        input {
+          padding: 0.75rem;
+          border: 2px solid var(--inputColor);
+          border-radius: 6px;
+          font-size: 0.95rem;
+          transition: all 0.3s ease;
+
+          &:focus {
+            outline: none;
+            border-color: var(--PrimaryColor);
+            box-shadow: 0 0 5px rgba(0, 121, 196, 0.2);
+          }
+        }
+      }
+
+      .submitBtn {
+        width: 100%;
+        padding: 0.9rem;
+        background: var(--PrimaryColor);
+        color: white;
+        border: none;
+        border-radius: 6px;
+        font-size: 1rem;
+        font-weight: 600;
+        cursor: pointer;
+        transition: all 0.3s ease;
+
+        &:hover {
+          background: var(--SecondaryColor);
+          transform: translateY(-2px);
+          box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+        }
+      }
+    }
+
+    .confirmationPage {
+      text-align: center;
+
+      h3 {
+        color: var(--blackColor);
+        margin-bottom: 1.5rem;
+        font-size: 1.3rem;
+      }
+
+      .confirmationDetails {
+        display: grid;
+        gap: 1.5rem;
+        margin: 2rem 0;
+
+        .detailBox {
+          background: var(--bodyColor);
+          padding: 1.5rem;
+          border-radius: 8px;
+          text-align: left;
+
+          &.highlight {
+            background: linear-gradient(135deg, var(--SecondaryColor), var(--PrimaryColor));
+            color: white;
+
+            h4 {
+              color: white;
+            }
+
+            p {
+              color: rgba(255, 255, 255, 0.95);
+            }
+          }
+
+          h4 {
+            font-size: 0.95rem;
+            color: var(--textColor);
+            margin-bottom: 0.75rem;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+          }
+
+          p {
+            color: var(--textColor);
+            font-size: 0.9rem;
+            margin: 0.5rem 0;
+
+            strong {
+              font-weight: 600;
+            }
+
+            &.location {
+              color: var(--greyText);
+              font-size: 0.85rem;
+            }
+
+            &.costBreakdown {
+              font-size: 1.3rem;
+              font-weight: 700;
+              margin: 0.5rem 0;
+            }
+
+            &.note {
+              font-size: 0.8rem;
+              font-style: italic;
+              opacity: 0.8;
+            }
+          }
+        }
+      }
+
+      .confirmationMessage {
+        background: rgba(0, 150, 0, 0.1);
+        border-left: 4px solid #009600;
+        padding: 1.5rem;
+        border-radius: 8px;
+        margin: 1.5rem 0;
+
+        p {
+          color: var(--textColor);
+          font-size: 0.95rem;
+          line-height: 1.6;
+          margin: 0;
+        }
+      }
+
+      .confirmBtn {
+        width: 100%;
+        padding: 0.9rem;
+        background: var(--PrimaryColor);
+        color: white;
+        border: none;
+        border-radius: 6px;
+        font-size: 1rem;
+        font-weight: 600;
+        cursor: pointer;
+        transition: all 0.3s ease;
+
+        &:hover {
+          background: var(--SecondaryColor);
+          transform: translateY(-2px);
+          box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+        }
+      }
+    }
+  }
+}

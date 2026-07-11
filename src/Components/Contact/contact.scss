@@ -1,0 +1,257 @@
+.contact {
+  padding: 6rem 0;
+  background: #f7f7fb;
+}
+
+.contactContainer {
+  display: grid;
+  gap: 2.5rem;
+}
+
+.contactTitle {
+  max-width: 700px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+.contactTitle small {
+  color: #555;
+  font-size: 0.9rem;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+}
+
+.contactTitle h2 {
+  margin: 1rem 0;
+  font-size: 2.5rem;
+  color: #151b3b;
+}
+
+.contactTitle p {
+  color: #5f6074;
+  line-height: 1.8;
+}
+
+.contactContent {
+  display: grid;
+  gap: 2rem;
+}
+
+.contactInfo {
+  display: grid;
+  gap: 1rem;
+}
+
+.infoCard {
+  background: #ffffff;
+  border-radius: 18px;
+  padding: 1.5rem;
+  box-shadow: 0 20px 60px rgba(93, 103, 183, 0.08);
+}
+
+.infoCard .icon {
+  font-size: 2rem;
+  color: #2051d4;
+  margin-bottom: 1rem;
+}
+
+.infoCard h4 {
+  margin-bottom: 0.75rem;
+  color: #151b3b;
+}
+
+.infoCard p {
+  color: #5f6074;
+  line-height: 1.8;
+}
+
+.contactForm {
+  display: grid;
+  gap: 1rem;
+  background: #ffffff;
+  border-radius: 18px;
+  padding: 2rem;
+  box-shadow: 0 20px 60px rgba(93, 103, 183, 0.08);
+}
+
+.inputGroup {
+  display: grid;
+  gap: 0.5rem;
+}
+
+.inputGroup label {
+  color: #151b3b;
+  font-weight: 600;
+}
+
+.inputGroup input,
+.inputGroup textarea {
+  width: 100%;
+  border: 1px solid #dcdce8;
+  border-radius: 12px;
+  padding: 0.95rem 1rem;
+  font-size: 1rem;
+  color: #151b3b;
+  background: #fafafa;
+}
+
+.inputGroup textarea {
+  resize: vertical;
+}
+
+.sendBtn {
+  width: fit-content;
+  margin-top: 1rem;
+  background: #2051d4;
+  color: #fff;
+}
+
+/* Helpline Section */
+.helplineSection {
+  margin-top: 3rem;
+  padding: 2rem;
+  background: #ffffff;
+  border-radius: 18px;
+  box-shadow: 0 20px 60px rgba(93, 103, 183, 0.08);
+}
+
+.helplineSection h3 {
+  text-align: center;
+  font-size: 2rem;
+  color: #151b3b;
+  margin-bottom: 2rem;
+}
+
+.helplineGrid {
+  display: grid;
+  gap: 1.5rem;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+}
+
+.helplineCard {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  border-radius: 14px;
+  padding: 1.5rem;
+  color: #fff;
+  box-shadow: 0 10px 30px rgba(102, 126, 234, 0.2);
+  transition: transform 0.3s ease;
+}
+
+.helplineCard:hover {
+  transform: translateY(-5px);
+}
+
+.helplineCard h4 {
+  color: #fff;
+  font-size: 1.1rem;
+  margin-bottom: 1rem;
+  border-bottom: 2px solid rgba(255, 255, 255, 0.3);
+  padding-bottom: 0.75rem;
+}
+
+.helplineCard p {
+  color: rgba(255, 255, 255, 0.95);
+  margin: 0.6rem 0;
+  font-size: 0.95rem;
+  line-height: 1.6;
+}
+
+.helplineCard strong {
+  color: #fff;
+  font-weight: 600;
+}
+
+/* Security Guide Section */
+.securityGuideSection {
+  margin-top: 3rem;
+  padding: 2rem;
+  background: #ffffff;
+  border-radius: 18px;
+  box-shadow: 0 20px 60px rgba(93, 103, 183, 0.08);
+}
+
+.securityGuideSection h3 {
+  text-align: center;
+  font-size: 2rem;
+  color: #151b3b;
+  margin-bottom: 2rem;
+}
+
+.guideContent {
+  display: grid;
+  gap: 1.5rem;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+}
+
+.guideCard {
+  background: #f9fafb;
+  border-left: 5px solid #2051d4;
+  border-radius: 10px;
+  padding: 1.5rem;
+  transition: all 0.3s ease;
+}
+
+.guideCard:hover {
+  box-shadow: 0 10px 30px rgba(32, 81, 212, 0.1);
+  transform: translateX(5px);
+}
+
+.guideCard h4 {
+  color: #151b3b;
+  font-size: 1.15rem;
+  margin-bottom: 1rem;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.guideCard ul {
+  list-style: none;
+  padding: 0;
+}
+
+.guideCard li {
+  color: #5f6074;
+  font-size: 0.95rem;
+  padding: 0.6rem 0;
+  line-height: 1.6;
+  position: relative;
+  padding-left: 1.5rem;
+}
+
+.guideCard li:before {
+  content: "✓";
+  position: absolute;
+  left: 0;
+  color: #2051d4;
+  font-weight: bold;
+  font-size: 1.1rem;
+}
+
+@media screen and (min-width: 768px) {
+  .contactContent {
+    grid-template-columns: 1fr 1.2fr;
+  }
+
+  .helplineGrid {
+    grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+  }
+
+  .guideContent {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media screen and (min-width: 1024px) {
+  .contactTitle h2 {
+    font-size: 3rem;
+  }
+
+  .helplineGrid {
+    grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+  }
+
+  .guideContent {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}

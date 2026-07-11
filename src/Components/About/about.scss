@@ -1,0 +1,519 @@
+.about {
+  padding: 0;
+}
+
+/* Hero Section */
+.aboutHero {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: #fff;
+  padding: 6rem 2rem;
+  text-align: center;
+}
+
+.heroContent {
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.heroContent h1 {
+  font-size: 3rem;
+  margin-bottom: 1.5rem;
+  line-height: 1.2;
+}
+
+.heroContent p {
+  font-size: 1.2rem;
+  line-height: 1.8;
+  opacity: 0.95;
+}
+
+/* Section Header */
+.sectionHeader {
+  text-align: center;
+  margin-bottom: 3rem;
+}
+
+.sectionHeader h2 {
+  font-size: 2.5rem;
+  color: #151b3b;
+  margin-bottom: 0.75rem;
+}
+
+.sectionHeader p {
+  color: #5f6074;
+  font-size: 1.1rem;
+}
+
+/* Main Statistics Section */
+.mainStatsSection {
+  background: #f7f7fb;
+  padding: 4rem 0;
+}
+
+.statsGrid {
+  display: grid;
+  gap: 2rem;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+}
+
+.statBox {
+  background: #fff;
+  border-left: 6px solid #2051d4;
+  border-radius: 12px;
+  padding: 2.5rem 2rem;
+  text-align: center;
+  box-shadow: 0 10px 30px rgba(93, 103, 183, 0.08);
+  transition: all 0.3s ease;
+}
+
+.statBox:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 20px 50px rgba(93, 103, 183, 0.15);
+}
+
+.statIcon {
+  font-size: 2.5rem;
+  margin-bottom: 1rem;
+}
+
+.statBox h3 {
+  font-size: 2.5rem;
+  margin: 1rem 0;
+  font-weight: bold;
+}
+
+.statBox p {
+  color: #5f6074;
+  font-size: 0.95rem;
+}
+
+/* Growth Section */
+.growthSection {
+  background: #fff;
+  padding: 4rem 0;
+}
+
+.chartContainer {
+  overflow-x: auto;
+  margin-top: 2rem;
+}
+
+.growthTable {
+  width: 100%;
+  border-collapse: collapse;
+  background: #fff;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 10px 30px rgba(93, 103, 183, 0.08);
+}
+
+.growthTable thead {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: #fff;
+}
+
+.growthTable th {
+  padding: 1.5rem;
+  text-align: left;
+  font-weight: 600;
+}
+
+.growthTable td {
+  padding: 1.5rem;
+  border-bottom: 1px solid #e5e5e5;
+  color: #5f6074;
+}
+
+.growthTable tbody tr:hover {
+  background: #f7f7fb;
+}
+
+.growthTable tbody tr:last-child td {
+  border-bottom: none;
+}
+
+.growth {
+  text-align: center;
+}
+
+.badge {
+  background: #d4f4dd;
+  color: #228b22;
+  padding: 0.5rem 1rem;
+  border-radius: 20px;
+  font-weight: 600;
+  font-size: 0.85rem;
+}
+
+/* Milestones Section */
+.milestonesSection {
+  background: #f7f7fb;
+  padding: 4rem 0;
+}
+
+.timelimeContainer {
+  display: grid;
+  gap: 2.5rem;
+  max-width: 800px;
+  margin: 0 auto;
+  position: relative;
+}
+
+.timelimeContainer::before {
+  content: '';
+  position: absolute;
+  left: 30px;
+  top: 0;
+  bottom: 0;
+  width: 2px;
+  background: linear-gradient(180deg, #667eea 0%, #764ba2 100%);
+}
+
+.timelineItem {
+  display: grid;
+  grid-template-columns: 80px 1fr;
+  gap: 2rem;
+  align-items: flex-start;
+}
+
+.timelineMarker {
+  font-size: 2.5rem;
+  text-align: center;
+  background: #fff;
+  border-radius: 50%;
+  width: 80px;
+  height: 80px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 10px 30px rgba(93, 103, 183, 0.1);
+  position: relative;
+  z-index: 1;
+}
+
+.timelineContent {
+  background: #fff;
+  padding: 2rem;
+  border-radius: 12px;
+  box-shadow: 0 10px 30px rgba(93, 103, 183, 0.08);
+}
+
+.timelineContent h4 {
+  color: #151b3b;
+  font-size: 1.3rem;
+  margin-bottom: 0.5rem;
+}
+
+.timelineContent p {
+  color: #5f6074;
+  line-height: 1.6;
+}
+
+/* Demographics Section */
+.demographicsSection {
+  background: #fff;
+  padding: 4rem 0;
+}
+
+.demographicsGrid {
+  display: grid;
+  gap: 2rem;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+}
+
+.demoCard {
+  background: linear-gradient(135deg, #f5f7fa 0%, #f0f1fa 100%);
+  border: 2px solid #e5e5e5;
+  border-radius: 12px;
+  padding: 2rem;
+  transition: all 0.3s ease;
+}
+
+.demoCard:hover {
+  border-color: #667eea;
+  box-shadow: 0 10px 30px rgba(102, 126, 234, 0.1);
+}
+
+.demoCard h4 {
+  color: #151b3b;
+  font-size: 1.2rem;
+  margin-bottom: 1.5rem;
+}
+
+.demoBar {
+  display: grid;
+  gap: 1rem;
+}
+
+.bar {
+  background: linear-gradient(90deg, #667eea 0%, #764ba2 100%);
+  border-radius: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  padding: 0.5rem 1rem;
+  color: #fff;
+  font-size: 0.9rem;
+  font-weight: 500;
+}
+
+.demoStats {
+  display: grid;
+  gap: 1rem;
+}
+
+.demoStats p {
+  color: #5f6074;
+  font-size: 1rem;
+  margin: 0;
+  padding: 0.75rem;
+  background: rgba(102, 126, 234, 0.05);
+  border-radius: 8px;
+  border-left: 3px solid #667eea;
+}
+
+/* Testimonial Section */
+.testimonialSection {
+  background: #f7f7fb;
+  padding: 4rem 0;
+}
+
+.testimonialGrid {
+  display: grid;
+  gap: 2rem;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+}
+
+.testimonialCard {
+  background: #fff;
+  border-radius: 12px;
+  padding: 2rem;
+  box-shadow: 0 10px 30px rgba(93, 103, 183, 0.08);
+  transition: all 0.3s ease;
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.testimonialCard:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 20px 50px rgba(93, 103, 183, 0.15);
+}
+
+.rating {
+  color: #ffc107;
+  font-size: 1.2rem;
+  letter-spacing: 0.2em;
+}
+
+.testimonialText {
+  color: #5f6074;
+  font-size: 0.95rem;
+  line-height: 1.7;
+  font-style: italic;
+  flex-grow: 1;
+}
+
+.testimonialAuthor {
+  border-top: 1px solid #e5e5e5;
+  padding-top: 1rem;
+}
+
+.testimonialAuthor h4 {
+  color: #151b3b;
+  font-size: 1rem;
+  margin-bottom: 0.25rem;
+}
+
+.testimonialAuthor p {
+  color: #667eea;
+  font-size: 0.85rem;
+  margin: 0;
+}
+
+/* Impact Section */
+.impactSection {
+  background: #fff;
+  padding: 4rem 0;
+}
+
+.impactContent {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 3rem;
+  align-items: center;
+}
+
+.impactText h2 {
+  font-size: 2.5rem;
+  color: #151b3b;
+  margin-bottom: 1rem;
+}
+
+.impactText > p {
+  color: #5f6074;
+  font-size: 1.05rem;
+  line-height: 1.8;
+  margin-bottom: 2rem;
+}
+
+.impactText h3 {
+  color: #151b3b;
+  font-size: 1.3rem;
+  margin-bottom: 1.5rem;
+}
+
+.impactText ul {
+  list-style: none;
+  padding: 0;
+}
+
+.impactText li {
+  color: #5f6074;
+  font-size: 1rem;
+  padding: 0.75rem 0;
+  line-height: 1.6;
+}
+
+.impactStats {
+  display: grid;
+  gap: 1.5rem;
+  grid-template-columns: repeat(2, 1fr);
+}
+
+.impactBox {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: #fff;
+  border-radius: 12px;
+  padding: 2rem;
+  text-align: center;
+  box-shadow: 0 10px 30px rgba(102, 126, 234, 0.2);
+}
+
+.impactBox h4 {
+  font-size: 2rem;
+  margin-bottom: 0.5rem;
+}
+
+.impactBox p {
+  color: rgba(255, 255, 255, 0.9);
+  font-size: 0.95rem;
+}
+
+/* CTA Section */
+.ctaSection {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: #fff;
+  padding: 4rem 2rem;
+  text-align: center;
+}
+
+.ctaContent h2 {
+  font-size: 2.5rem;
+  margin-bottom: 1rem;
+}
+
+.ctaContent p {
+  font-size: 1.1rem;
+  margin-bottom: 2rem;
+  opacity: 0.95;
+}
+
+.ctaBtn {
+  background: #fff;
+  color: #667eea;
+  font-weight: 600;
+  padding: 1rem 2rem;
+  border-radius: 12px;
+  border: none;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  font-size: 1rem;
+}
+
+.ctaBtn:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+}
+
+/* Responsive Design */
+@media screen and (max-width: 768px) {
+  .heroContent h1 {
+    font-size: 2rem;
+  }
+
+  .heroContent p {
+    font-size: 1rem;
+  }
+
+  .sectionHeader h2 {
+    font-size: 1.8rem;
+  }
+
+  .sectionHeader p {
+    font-size: 0.95rem;
+  }
+
+  .statsGrid {
+    grid-template-columns: 1fr;
+  }
+
+  .impactContent {
+    grid-template-columns: 1fr;
+  }
+
+  .impactStats {
+    grid-template-columns: 1fr;
+  }
+
+  .timelimeContainer::before {
+    left: 20px;
+  }
+
+  .timelineItem {
+    grid-template-columns: 60px 1fr;
+    gap: 1rem;
+  }
+
+  .timelineMarker {
+    width: 60px;
+    height: 60px;
+    font-size: 2rem;
+  }
+
+  .timelineContent {
+    padding: 1.5rem;
+  }
+
+  .growthTable th,
+  .growthTable td {
+    padding: 0.75rem;
+    font-size: 0.85rem;
+  }
+
+  .demographicsGrid {
+    grid-template-columns: 1fr;
+  }
+
+  .testimonialGrid {
+    grid-template-columns: 1fr;
+  }
+
+  .ctaContent h2 {
+    font-size: 1.8rem;
+  }
+}
+
+@media screen and (min-width: 1024px) {
+  .statsGrid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  .demographicsGrid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  .testimonialGrid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
